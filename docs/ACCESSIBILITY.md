@@ -1,0 +1,5 @@
+# Design and arithmetic limits
+
+Native labeled color/weight select elements and size range support keyboard with Home/End. Swap and matrix cells set draft state; Apply, Undo and Reset use native buttons; disabled Undo reflects history and status announces draft/applied changes. Matrix cells include exact pair names, ratio and AA/AAA arithmetic results in accessible text. The deliberately low-contrast preview is marked decorative (aria-hidden) and all numeric receipts, state and controls have separate readable presentation. Matrix uses table headers and a focusable horizontally scrollable region rather than document overflow. Selected pair is outlined and independently labeled in applied text.
+
+Original art has descriptive alternative text. Navigation wraps, layouts reflow and reduced motion disables smooth scrolling. No audio or pointer-only task. The tool's mathematical comparison is limited to opaque sRGB text contrast thresholds and an assumed size/weight. No WCAG conformance or comprehensive accessibility audit is claimed, for either the plate art, sample or this website.
